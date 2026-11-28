@@ -70,10 +70,10 @@ The remaining work focuses on reliability, documentation, and release readiness.
 
 ### Documentation
 
-- [ ] Document installation
-- [ ] Document configuration
-- [ ] Add example configuration
-- [ ] Document supported road weather values
+- [x] Document installation
+- [x] Document configuration
+- [x] Add example configuration
+- [x] Document supported road weather values
 - [ ] Update architecture documentation to reflect the implementation
 - [ ] Add screenshots after the UI is stable
 - [ ] Prepare v0.1 release notes
